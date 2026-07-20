@@ -1,0 +1,18 @@
+{
+  "chatwork": [
+    {
+      "room_id": "",
+      "client": "",
+      "project_id": "",
+      "schedule": "*/5 * * * *"
+    }
+  ],
+  "backlog": [
+    {
+      "project_id": "",
+      "client": "",
+      "status_id": [4],
+      "schedule": "*/30 * * * *"
+    }
+  ]
+}
